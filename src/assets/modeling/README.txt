@@ -1,0 +1,3 @@
+Apni modelling photos (jpg, png, webp) isi folder mein daalo. Website par apne aap aa jayengi.
+Order filename se banta hai: 01.jpg, 02.jpg, 03.jpg ...
+Ek photo 400 KB se kam rakhna, portrait (3:4) best lagegi.
